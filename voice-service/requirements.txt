@@ -1,0 +1,12 @@
+# Core service (mock backend runs with just these)
+fastapi>=0.111
+uvicorn>=0.30
+numpy>=1.26
+python-multipart>=0.0.9
+
+# Optional, better loudness normalization (falls back to RMS if missing)
+# pyloudnorm>=0.1.1
+
+# Real TTS backends install their own extras, see backends/README.md
+# torch / torchaudio etc. are intentionally NOT pinned here — install per
+# backend on the target machine (M4: pip install torch --index-url default).

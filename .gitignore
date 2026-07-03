@@ -1,0 +1,31 @@
+# Node
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+
+# Remotion
+app/out/
+.remotion/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Voice service runtime data
+voice-service/data/
+voice-service/.cache/
+
+# App runtime data
+app/data/
+app/public/audio/
+app/public/images/sample-*.svg
+
+# Env
+.env
+.env.local
+
+# OS
+.DS_Store
